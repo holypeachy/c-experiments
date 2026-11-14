@@ -1,0 +1,9 @@
+# C Experiments
+
+A collection of small C projects. These projects are primarily for learning Linux concepts or just exploring the C language.
+
+## Projects
+
+- **[c-snake](./c-snake)** — A simple Snake game built with C and raylib.
+  - Requires raylib
+- **[tinyshell](./tinyshell)** — A minimal Unix shell testing command execution and basic operating system interfaces.
