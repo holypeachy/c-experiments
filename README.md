@@ -8,4 +8,4 @@ A collection of small C projects. These projects are primarily for learning Linu
   - Requires raylib
 - **[tinyshell](./tinyshell)** — A minimal Unix shell, testing command execution and basic operating system interfaces.
 - **[celf](./celf)** — ELF Binary inspector.
-- **[myalloc](./myalloc)** — An indexed, first-fit allocator.
+- **[myalloc](./myalloc)** — A general purpose, indexed, first-fit allocator.

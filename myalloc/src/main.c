@@ -12,6 +12,7 @@ int main(void){
 	}
 
 	// alloc
+	pls(gator, 22);
 	
 	if (free_cator(gator) == -1){
 		puts("free_cator failed");

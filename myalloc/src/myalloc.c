@@ -4,6 +4,8 @@
 #include <stddef.h>
 #include <stdint.h>
 #include <sys/mman.h>
+#include <stdalign.h>
+#include <stdio.h>
 
 #include "myalloc.h"
 
@@ -30,22 +32,36 @@ static int expand_table(allocator *cator) {
   return 0;
 }
 
-static int table_in(allocator *cator, size_t index, m_entry entry);
+static int table_in(allocator *cator, size_t index, m_entry entry){
+  return 0;
+}
 
-static space find_space(allocator *cator, size_t size);
+static space find_space(allocator *cator, size_t size){
+  space s;
+  s.index = 0;
+  s.start = (uint8_t*)&s;
+  return s;
+}
 
-static void table_rm(allocator *cator, size_t index);
+static void table_rm(allocator *cator, size_t index){
+  
+}
 
-static int find_entry_index(allocator *cator, void *ptr);
+static int find_entry_index(allocator *cator, void *ptr){
+  return 0;
+}
 
-static size_t align(size_t size);
+static size_t align(size_t size){
+  size_t alignment = alignof(max_align_t);
+  size_t padding = (alignment - (size % alignment)) % 16;
+  return size + padding;
+}
 
 static void *alloc(size_t size) {
   void *ptr = mmap(NULL, size, PROT_READ | PROT_WRITE,
                    MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
-  if (ptr == MAP_FAILED) {
-    return NULL;
-  }
+  if (ptr == MAP_FAILED) return NULL;
+
   return ptr;
 }
 
