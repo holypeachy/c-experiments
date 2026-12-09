@@ -1,5 +1,5 @@
 bug:
-    cc --std=c17 -Wall -Iinclude src/*.c -o bin/a
+    cc --std=c17 -Wall -g -O0 -Iinclude src/*.c -o bin/a
 
 release:
     cc -O3 -DNDEBUG -s -Wall -Iinclude src/*.c -o bin/a

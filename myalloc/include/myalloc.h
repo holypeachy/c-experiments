@@ -9,18 +9,18 @@
 
 
 typedef struct{
-   uint8_t *start;
-   uint8_t *end;
+	uint8_t *start;
+	uint8_t *end;
 } m_entry;
 
 typedef struct {
-   size_t cap;
-   uint8_t *mem;
-   size_t used;
+	size_t cap;
+	uint8_t *mem;
+	size_t used;
 
-   m_entry *table;
-   size_t table_cap;
-   size_t table_len;
+	m_entry *table;
+	size_t table_cap;
+	size_t table_len;
 } allocator;
 
 allocator *new_cator(size_t init_size);
